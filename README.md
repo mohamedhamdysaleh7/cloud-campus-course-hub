@@ -17,4 +17,3 @@ A shared cloud space where all materials for each course are kept in one organiz
 - **Everything in One Place:** No more hunting for random links across different chats.
 - **Saves Time:** Students can find any lecture or sheet in seconds.
 - **Less Confusion:** Everyone has access to the exact same updated files before exams.
-- **Mobile-Friendly:** Students can quickly check lecture files from their phones anywhere on campus.
