@@ -19,11 +19,10 @@ Each contributor must complete **all four** items:
 
 | Task | Mohamed | Abdulrahman |
 |------|:-------:|:-----------:|
-| 🐛 Create **1 Issue** | ⬜ | ⬜ |
+| 🐛 Create **Issues** | 1 ⬜ | 2 ⬜ ⬜ |
 | 🌿 Create **1 Branch** | ⬜ | ⬜ |
 | 💾 Make **1 Commit** | ⬜ | ⬜ |
 | 🔀 Open **1 Pull Request** | ⬜ | ⬜ |
-
 ---
 
 ## 🔄 Workflow
@@ -149,10 +148,11 @@ Closes #1
 - [ ] Pull Request opened
 
 ### Abdulrahman Mohamed (`abdulrahmanmohamed3a-creator`)
-- [ ] Issue created
+- [ ] Issue #1 created
+- [ ] Issue #2 created
 - [ ] Branch created
 - [ ] Commit made
-- [ ] Pull Request opened
+- [ ] Pull Request opened (links both issues)
 
 ---
 
